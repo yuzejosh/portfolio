@@ -1,0 +1,5 @@
+tsconfig.tsbuildinfo
+AGENTS.md
+.env*
+.next
+node_modules
